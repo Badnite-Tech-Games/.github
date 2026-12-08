@@ -4,7 +4,7 @@
   If you can explain the fourth one, info@badnite.tech. We can't.
 -->
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Badnite — Tech · Games · Ankara. Bad nights are our job. Good mornings are yours." />
+  <img src="./assets/night-sky.svg" width="100%" alt="Badnite — Tech · Games · Ankara. Bad nights are our job. Good mornings are yours." />
 </p>
 
 <p align="center">
