@@ -52,7 +52,7 @@ Badnite is a small company from Ankara with two halves that share one habit: doi
 
 ### How we work
 
-| | |
+| Principle | In practice |
 |---|---|
 | **Secure by design** | Segmentation, hardening and monitoring from day one, not added later. |
 | **Automated** | Pipelines and infrastructure as code replace the manual steps that fail at 2 a.m. |
