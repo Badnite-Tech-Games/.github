@@ -161,7 +161,7 @@ We are always happy to hear from good engineers and good game people: [info@badn
 
 ## 📮 Send a caw
 
-| | |
+| For | Write to |
 |---|---|
 | Projects, audits, partnerships | [info@badnite.tech](mailto:info@badnite.tech) · [badnite.tech/contact](https://badnite.tech/contact/) |
 | Players, press, bug reports | [info@badnitegames.co](mailto:info@badnitegames.co) |
