@@ -181,6 +181,15 @@ It grew out of the daily work on the systems we integrate. Routine tasks that us
       <sub>60 levels in 3 worlds · 8 skins · 10 languages · offline, no personal data</sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top" align="center">
+      <a href="https://badnitegames.co/games/duckasso/" title="Paint it, then meet its duck twin."><img src="./assets/duckasso.webp" width="50%" alt="Duckasso: Paint Famous Art" /></a>
+      <p><b><a href="https://badnitegames.co/games/duckasso/">Duckasso: Paint Famous Art</a></b><br/>
+      <img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
+      <p>Paint the Mona Lisa, The Starry Night and more, block by block, then meet their duck twins.</p>
+      <sub>400 levels · 80 masterpieces and 40 duck parodies · daily painting · offline</sub>
+    </td>
+  </tr>
 </table>
 
 <a name="flock"></a>
