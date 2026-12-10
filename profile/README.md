@@ -96,30 +96,58 @@ Infrastructure fails at inconvenient hours. Our job is to make sure the only peo
 
 It grew out of the daily work on the systems we integrate. Routine tasks that used to take five consoles, a spreadsheet and a script now happen in one window. <sub>(Screenshot uses fictional demo data. No real users were unlocked.)</sub>
 
+## 🧰 Free software
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Badnite-Tech-Games/crowflight" title="How fast is your network, really?"><img src="./assets/crowflight.webp" width="100%" alt="Crowflight" /></a>
+      <p><b><a href="https://github.com/Badnite-Tech-Games/crowflight">Crowflight</a></b><br/>
+      <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux-free-F4C98E?style=flat-square&labelColor=070B1A" alt="Free for Windows and Linux" /></p>
+      <p>A friendly window for iperf3: network speed, latency under load, a browser test for phones and PDF reports.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Badnite-Tech-Games/confcrow" title="Check the file before the server does."><img src="./assets/confcrow.webp" width="100%" alt="Confcrow" /></a>
+      <p><b><a href="https://github.com/Badnite-Tech-Games/confcrow">Confcrow</a></b><br/>
+      <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux-free-F4C98E?style=flat-square&labelColor=070B1A" alt="Free for Windows and Linux" /></p>
+      <p>Checks and tidies config files: YAML, JSON, nginx, netplan, Docker Compose, Kubernetes, sshd, fstab and more. Everything stays on your computer.</p>
+    </td>
+  </tr>
+</table>
+
+Both are on <a href="https://badnite.tech/software/">badnite.tech/software</a>.
+
 ## 🎮 Badnite Games
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <a href="https://play.google.com/store/apps/details?id=co.badnitegames.ludamira" title="Out now. Go on, one quick game."><img src="./assets/ludamira.webp" width="100%" alt="Ludamira" /></a>
       <p><b><a href="https://badnitegames.co/games/ludamira/">Ludamira</a></b><br/>
       <img src="https://img.shields.io/badge/Google%20Play-out%20now-F4C98E?style=flat-square&labelColor=070B1A" alt="Out now on Google Play" /></p>
       <p>35 board, card, tile and dice games in one hand, in portrait: chess, backgammon, Okey, Spades, shogi, hanafuda and more, all by their official rules.</p>
       <sub>4 AI levels · daily challenge · 57 achievements · 15 languages · offline. Everything is earned by playing; nothing is sold.</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <a href="https://badnitegames.co/games/gleam-and-gloom/" title="Move the light, not the hero."><img src="./assets/gleam-and-gloom.webp" width="100%" alt="Gleam and Gloom: Shadow Puzzle" /></a>
       <p><b><a href="https://badnitegames.co/games/gleam-and-gloom/">Gleam and Gloom</a></b><br/>
       <img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
       <p>Every lamp on the road home has gone out. Turn the light so shadows become bridges, and stay away from Gloom, who walks over the bridges you build.</p>
       <sub>150 handmade levels · 30 worlds · mirrors and colored lamps · daily puzzle · 10 languages</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <a href="https://badnitegames.co/games/duckchess/" title="Yes, the crows made a duck game. We don't talk about it."><img src="./assets/duckchess.webp" width="100%" alt="DuckThis Chess" /></a>
       <p><b><a href="https://badnitegames.co/games/duckchess/">DuckThis Chess</a></b><br/>
       <img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
       <p>Real chess where every piece is a pixel-art duck and every capture becomes a short duel. The rules never change, only the show does.</p>
       <sub>4 AI levels · two players on one phone · timed games · daily mate puzzle · offline, no account</sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://badnitegames.co/games/graviti/" title="One tap. Down is up."><img src="./assets/graviti.webp" width="100%" alt="Graviti: Flip Runner" /></a>
+      <p><b><a href="https://badnitegames.co/games/graviti/">Graviti: Flip Runner</a></b><br/>
+      <img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
+      <p>A one-tap gravity runner. Your runner never stops: tap anywhere to flip gravity and dodge through 60 neon levels.</p>
+      <sub>60 levels in 3 worlds · 8 skins · 10 languages · offline, no personal data</sub>
     </td>
   </tr>
 </table>
@@ -151,8 +179,8 @@ Because good things get built on bad nights: outages fixed, levels finished, cof
 **Is it the network?**
 Probably not. Is it DNS? We will check DNS first anyway.
 
-**Why are the repositories private?**
-Client work stays with the client, and unreleased games stay unreleased until they are good. If you need something, ask; we answer even in daylight.
+**Why are most repositories private?**
+Client work stays with the client, and unreleased games stay unreleased until they are good. The free tools are public. If you need something, ask; we answer even in daylight.
 
 **Do you hire?**
 We are always happy to hear from good engineers and good game people: [info@badnite.tech](mailto:info@badnite.tech).
