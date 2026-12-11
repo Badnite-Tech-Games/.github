@@ -31,7 +31,7 @@
       </a>
       <p><b><i>Sleep well. We're up.</i></b></p>
       <p>Systems integrator and IT consultancy: networks, data centers and delivery pipelines, plus the engineers who keep them running. Vendor-neutral.</p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="50%" valign="top" align="center">
       <a href="https://badnitegames.co" title="badnitegames.co">
         <picture>
@@ -41,7 +41,7 @@
       </a>
       <p><b><i>Good games for bad nights.</i></b></p>
       <p>An indie studio of three people making games after dark, for mobile and PC. Gameplay first; everything else can wait until morning.</p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
 </table>
 
@@ -54,30 +54,30 @@
   <tr>
     <td width="33%" valign="top">
       <p align="center"><img src="./assets/s-network.svg" width="56" alt="" /><br/><b>Systems and networks</b><br/><sub>Resilient systems and fast networks, watched around the clock.</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="33%" valign="top">
       <p align="center"><img src="./assets/s-hardware.svg" width="56" alt="" /><br/><b>Hardware and integration</b><br/><sub>Servers, storage and network gear, racked and configured as one.</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="33%" valign="top">
       <p align="center"><img src="./assets/s-devops.svg" width="56" alt="" /><br/><b>DevOps and cloud</b><br/><sub>CI/CD and infrastructure as code. Releases are routine, rollbacks quick.</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
   <tr>
     <td width="33%" valign="top">
       <p align="center"><img src="./assets/s-code.svg" width="56" alt="" /><br/><b>Software development</b><br/><sub>Custom software that fits what you already run.</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="33%" valign="top">
       <p align="center"><img src="./assets/s-datacenter.svg" width="56" alt="" /><br/><b>Data center and virtualization</b><br/><sub>VMware, Proxmox or Hyper-V, getting more from your hardware.</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="33%" valign="top">
       <p align="center"><img src="./assets/s-people.svg" width="56" alt="" /><br/><b>Engineers on your team</b><br/><sub>On-site or remote, for one project or the long run.</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
 </table>
 
 <img src="./assets/night.svg" width="100%" alt="A night on call: backups start, a switch fails over, the on-call engineer reroutes, the module is replaced, the customer arrives to nothing" />
 
-<sub>An illustration of how on-call works, not a record of a specific night. The 03:00 commit, however, is real every night.</sub>
+<p align="center"><sub>An illustration of how on-call works, not a record of a specific night. The 03:00 commit, however, is real every night.</sub></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/VMware-1B1B45?style=flat-square&logo=vmware&logoColor=F4C98E" alt="VMware" />
@@ -100,7 +100,7 @@
   <img src="https://img.shields.io/badge/infrastructure%20care-24%2F7-8A506E?style=for-the-badge&labelColor=070B1A" alt="24/7 infrastructure care" />
 </p>
 
-### Dirhelm
+<h3 align="center">Dirhelm</h3>
 
 <a href="https://badnite.tech/dirhelm/" title="Five consoles, a spreadsheet and a script walk into a bar. Only Dirhelm walks out.">
   <picture>
@@ -109,13 +109,11 @@
   </picture>
 </a>
 
-**[Dirhelm](https://badnite.tech/dirhelm/)** is our licensed console for an entire IT estate: Active Directory, Exchange and Microsoft 365, devices, security tools and the service desk, in one place.
+<p align="center"><b><a href="https://badnite.tech/dirhelm/">Dirhelm</a></b> is our licensed console for an entire IT estate: Active Directory, Exchange and Microsoft 365, devices, security tools and the service desk, in one place.</p>
 
-- Role-based access, two-factor sign-in and a complete audit log of who did what
-- Installs in one step on Windows Server, licensed offline
-- On-premises: your data never leaves your network
+<p align="center">Role-based access, two-factor sign-in and a complete audit log<br/>One-step install on Windows Server, licensed offline<br/>On-premises: your data never leaves your network</p>
 
-It grew out of the daily work on the systems we integrate. Routine tasks that used to take five consoles, a spreadsheet and a script now happen in one window. <sub>(Screenshot uses fictional demo data. No real users were unlocked.)</sub>
+<p align="center">It grew out of the daily work on the systems we integrate. Routine tasks that used to take five consoles, a spreadsheet and a script now happen in one window.<br/><sub>(Screenshot uses fictional demo data. No real users were unlocked.)</sub></p>
 
 <a name="software"></a>
 <br/>
@@ -131,7 +129,7 @@ It grew out of the daily work on the systems we integrate. Routine tasks that us
       <p><a href="https://github.com/Badnite-Tech-Games/crowflight/releases/latest"><img src="https://img.shields.io/badge/download-Windows%20%C2%B7%20Linux-F4C98E?style=flat-square&labelColor=070B1A" alt="Download Crowflight" /></a></p>
       <p>A friendly window for iperf3: speed, latency under load, a browser test for phones and PDF reports.</p>
       <p><sub>Automatic updates on Windows · your results stay with you</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="50%" valign="top" align="center">
       <a href="https://github.com/Badnite-Tech-Games/confcrow"><img src="./assets/confcrow.webp" width="100%" alt="Confcrow" /></a>
       <h3><a href="https://github.com/Badnite-Tech-Games/confcrow">Confcrow</a></h3>
@@ -139,23 +137,7 @@ It grew out of the daily work on the systems we integrate. Routine tasks that us
       <p><a href="https://github.com/Badnite-Tech-Games/confcrow/releases/latest"><img src="https://img.shields.io/badge/download-Windows%20%C2%B7%20Linux-F4C98E?style=flat-square&labelColor=070B1A" alt="Download Confcrow" /></a></p>
       <p>Checks and tidies config files: YAML, JSON, nginx, netplan, Compose, sshd, fstab and more.</p>
       <p><sub>Automatic updates on Windows · your files stay with you</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/slymnpmk/WifiMotion">WifiMotion</a></h3>
-      <p><i>Is someone moving in there?</i></p>
-      <p><img src="https://img.shields.io/badge/source-Python-3A2F66?style=flat-square&labelColor=070B1A" alt="Open source" /></p>
-      <p>Experimental motion detection from Wi-Fi signals on Windows, with no extra hardware.</p>
-      <p><sub>Experimental · by Süleyman</sub></p>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3><a href="https://github.com/slymnpmk/grundig-tv-debloat">grundig-tv-debloat</a></h3>
-      <p><i>A TV should mostly be a TV.</i></p>
-      <p><img src="https://img.shields.io/badge/source-debloat%20list-3A2F66?style=flat-square&labelColor=070B1A" alt="Open source" /></p>
-      <p>A reversible debloat list for Grundig Android TV: switch off what you never asked for.</p>
-      <p><sub>Reversible · by Süleyman</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
 </table>
 
@@ -175,7 +157,7 @@ It grew out of the daily work on the systems we integrate. Routine tasks that us
       <p><a href="https://play.google.com/store/apps/details?id=co.badnitegames.ludamira"><img src="https://img.shields.io/badge/Google%20Play-out%20now-F4C98E?style=flat-square&labelColor=070B1A" alt="Out now on Google Play" /></a></p>
       <p>35 board, card, tile and dice games in portrait, from chess to Okey and hanafuda, by their official rules.</p>
       <p><sub>4 AI levels · daily challenge · 15 languages · offline</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="50%" valign="top" align="center">
       <a href="https://badnitegames.co/games/gleam-and-gloom/"><img src="./assets/gleam-and-gloom.webp" width="100%" alt="Gleam and Gloom" /></a>
       <h3><a href="https://badnitegames.co/games/gleam-and-gloom/">Gleam and Gloom</a></h3>
@@ -183,7 +165,7 @@ It grew out of the daily work on the systems we integrate. Routine tasks that us
       <p><img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
       <p>Turn the lamps so shadows become bridges home, and stay away from Gloom, who walks them too.</p>
       <p><sub>150 handmade levels · 30 worlds · daily puzzle · 10 languages</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
@@ -193,7 +175,7 @@ It grew out of the daily work on the systems we integrate. Routine tasks that us
       <p><img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
       <p>Real chess where every piece is a pixel-art duck and every capture becomes a short duel.</p>
       <p><sub>4 AI levels · daily mate puzzle · two players on one phone</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="50%" valign="top" align="center">
       <a href="https://badnitegames.co/games/graviti/"><img src="./assets/graviti.webp" width="100%" alt="Graviti: Flip Runner" /></a>
       <h3><a href="https://badnitegames.co/games/graviti/">Graviti: Flip Runner</a></h3>
@@ -201,7 +183,7 @@ It grew out of the daily work on the systems we integrate. Routine tasks that us
       <p><img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
       <p>Your runner never stops: tap anywhere to flip gravity and dodge through neon levels.</p>
       <p><sub>60 levels in 3 worlds · 8 skins · 10 languages · offline</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
@@ -211,7 +193,7 @@ It grew out of the daily work on the systems we integrate. Routine tasks that us
       <p><img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
       <p>Paint the Mona Lisa, The Starry Night and more, block by block, in a calm art puzzle.</p>
       <p><sub>400 levels · 80 masterpieces and 40 duck parodies</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="50%" valign="top" align="center">
       <a href="https://badnitegames.co/games/threeravens/"><img src="./assets/threeravens.webp" width="100%" alt="Three Ravens: Nightfall" /></a>
       <h3><a href="https://badnitegames.co/games/threeravens/">Three Ravens: Nightfall</a></h3>
@@ -219,7 +201,7 @@ It grew out of the daily work on the systems we integrate. Routine tasks that us
       <p><img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
       <p>A gothic falling-block puzzle for one hand: complete rows, break the seals, relight the valley.</p>
       <p><sub>60 levels in 6 acts · endless night · daily omen</sub></p>
-    </td>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
 </table>
 
@@ -266,17 +248,17 @@ We are always happy to hear from good engineers and good game people: [info@badn
 <a name="contact"></a>
 <br/>
 
-## 📮 Send a caw
+<h2 align="center">📮 Send a caw</h2>
 
 <table>
   <tr>
-    <td width="33%" valign="top" align="center"><b>Projects, audits, partnerships</b><br/><a href="mailto:info@badnite.tech">info@badnite.tech</a><br/><a href="https://badnite.tech/contact/">badnite.tech/contact</a></td>
-    <td width="33%" valign="top" align="center"><b>Players, press, bug reports</b><br/><a href="mailto:info@badnitegames.co">info@badnitegames.co</a><br/><a href="https://badnitegames.co/">badnitegames.co</a></td>
-    <td width="33%" valign="top" align="center"><b>Follow the studio</b><br/><a href="https://www.instagram.com/badnitegames/">Instagram</a><br/><a href="https://www.tiktok.com/@badnitegames">TikTok</a></td>
+    <td width="33%" valign="top" align="center"><b>Projects, audits, partnerships</b><br/><a href="mailto:info@badnite.tech">info@badnite.tech</a><br/><a href="https://badnite.tech/contact/">badnite.tech/contact</a><img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
+    <td width="33%" valign="top" align="center"><b>Players, press, bug reports</b><br/><a href="mailto:info@badnitegames.co">info@badnitegames.co</a><br/><a href="https://badnitegames.co/">badnitegames.co</a><img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
+    <td width="33%" valign="top" align="center"><b>Follow the studio</b><br/><a href="https://www.instagram.com/badnitegames/">Instagram</a><br/><a href="https://www.tiktok.com/@badnitegames">TikTok</a><img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
 </table>
 
-Not sure what you need? Most Badnite Tech clients start with a **[free infrastructure audit](https://badnite.tech/contact/)**: we look at what you have and tell you where the risk is.
+<p align="center">Not sure what you need? Most Badnite Tech clients start with a <b><a href="https://badnite.tech/contact/">free infrastructure audit</a></b>: we look at what you have and tell you where the risk is.</p>
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Sleep well. We're up." />
