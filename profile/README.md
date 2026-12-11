@@ -22,7 +22,7 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://badnite.tech" title="badnite.tech">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-dark.svg" />
@@ -32,7 +32,7 @@
       <p><b><i>Sleep well. We're up.</i></b></p>
       <p>Systems integrator and IT consultancy: networks, data centers and delivery pipelines, plus the engineers who keep them running. Vendor-neutral.</p>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://badnitegames.co" title="badnitegames.co">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/games-dark.svg" />
@@ -124,19 +124,37 @@ It grew out of the daily work on the systems we integrate. Routine tasks that us
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/Badnite-Tech-Games/crowflight"><img src="./assets/crowflight.webp" width="100%" alt="Crowflight" /></a>
-      <h3 align="center"><a href="https://github.com/Badnite-Tech-Games/crowflight">Crowflight</a></h3>
-      <p align="center"><i>How fast is your network, really?</i></p>
+      <h3><a href="https://github.com/Badnite-Tech-Games/crowflight">Crowflight</a></h3>
+      <p><i>How fast is your network, really?</i></p>
+      <p><a href="https://github.com/Badnite-Tech-Games/crowflight/releases/latest"><img src="https://img.shields.io/badge/download-Windows%20%C2%B7%20Linux-F4C98E?style=flat-square&labelColor=070B1A" alt="Download Crowflight" /></a></p>
       <p>A friendly window for iperf3: speed, latency under load, a browser test for phones and PDF reports.</p>
-      <p align="center"><a href="https://github.com/Badnite-Tech-Games/crowflight/releases/latest"><img src="https://img.shields.io/badge/download-Windows%20%C2%B7%20Linux-F4C98E?style=for-the-badge&labelColor=070B1A" alt="Download Crowflight for Windows or Linux" /></a></p>
+      <p><sub>Automatic updates on Windows · your results stay with you</sub></p>
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top" align="center">
       <a href="https://github.com/Badnite-Tech-Games/confcrow"><img src="./assets/confcrow.webp" width="100%" alt="Confcrow" /></a>
-      <h3 align="center"><a href="https://github.com/Badnite-Tech-Games/confcrow">Confcrow</a></h3>
-      <p align="center"><i>Which line is wrong?</i></p>
-      <p>Checks and tidies config files: YAML, JSON, nginx, netplan, Docker Compose, Kubernetes, sshd, fstab and more.</p>
-      <p align="center"><a href="https://github.com/Badnite-Tech-Games/confcrow/releases/latest"><img src="https://img.shields.io/badge/download-Windows%20%C2%B7%20Linux-F4C98E?style=for-the-badge&labelColor=070B1A" alt="Download Confcrow for Windows or Linux" /></a></p>
+      <h3><a href="https://github.com/Badnite-Tech-Games/confcrow">Confcrow</a></h3>
+      <p><i>Which line is wrong?</i></p>
+      <p><a href="https://github.com/Badnite-Tech-Games/confcrow/releases/latest"><img src="https://img.shields.io/badge/download-Windows%20%C2%B7%20Linux-F4C98E?style=flat-square&labelColor=070B1A" alt="Download Confcrow" /></a></p>
+      <p>Checks and tidies config files: YAML, JSON, nginx, netplan, Compose, sshd, fstab and more.</p>
+      <p><sub>Automatic updates on Windows · your files stay with you</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3><a href="https://github.com/slymnpmk/WifiMotion">WifiMotion</a></h3>
+      <p><i>Is someone moving in there?</i></p>
+      <p><img src="https://img.shields.io/badge/source-Python-3A2F66?style=flat-square&labelColor=070B1A" alt="Open source" /></p>
+      <p>Experimental motion detection from Wi-Fi signals on Windows, with no extra hardware.</p>
+      <p><sub>Experimental · by Süleyman</sub></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3><a href="https://github.com/slymnpmk/grundig-tv-debloat">grundig-tv-debloat</a></h3>
+      <p><i>A TV should mostly be a TV.</i></p>
+      <p><img src="https://img.shields.io/badge/source-debloat%20list-3A2F66?style=flat-square&labelColor=070B1A" alt="Open source" /></p>
+      <p>A reversible debloat list for Grundig Android TV: switch off what you never asked for.</p>
+      <p><sub>Reversible · by Süleyman</sub></p>
     </td>
   </tr>
 </table>
@@ -150,47 +168,61 @@ It grew out of the daily work on the systems we integrate. Routine tasks that us
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=co.badnitegames.ludamira" title="Out now. Go on, one quick game."><img src="./assets/ludamira.webp" width="100%" alt="Ludamira" /></a>
-      <p><b><a href="https://badnitegames.co/games/ludamira/">Ludamira</a></b><br/>
-      <img src="https://img.shields.io/badge/Google%20Play-out%20now-F4C98E?style=flat-square&labelColor=070B1A" alt="Out now on Google Play" /></p>
-      <p>35 board, card, tile and dice games in one hand, in portrait: chess, backgammon, Okey, Spades, shogi, hanafuda and more, all by their official rules.</p>
-      <sub>4 AI levels · daily challenge · 57 achievements · 15 languages · offline. Everything is earned by playing; nothing is sold.</sub>
+    <td width="50%" valign="top" align="center">
+      <a href="https://badnitegames.co/games/ludamira/"><img src="./assets/ludamira.webp" width="100%" alt="Ludamira" /></a>
+      <h3><a href="https://badnitegames.co/games/ludamira/">Ludamira</a></h3>
+      <p><i>One quick game. Go on.</i></p>
+      <p><a href="https://play.google.com/store/apps/details?id=co.badnitegames.ludamira"><img src="https://img.shields.io/badge/Google%20Play-out%20now-F4C98E?style=flat-square&labelColor=070B1A" alt="Out now on Google Play" /></a></p>
+      <p>35 board, card, tile and dice games in portrait, from chess to Okey and hanafuda, by their official rules.</p>
+      <p><sub>4 AI levels · daily challenge · 15 languages · offline</sub></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://badnitegames.co/games/gleam-and-gloom/" title="Move the light, not the hero."><img src="./assets/gleam-and-gloom.webp" width="100%" alt="Gleam and Gloom: Shadow Puzzle" /></a>
-      <p><b><a href="https://badnitegames.co/games/gleam-and-gloom/">Gleam and Gloom</a></b><br/>
-      <img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
-      <p>Every lamp on the road home has gone out. Turn the light so shadows become bridges, and stay away from Gloom, who walks over the bridges you build.</p>
-      <sub>150 handmade levels · 30 worlds · mirrors and colored lamps · daily puzzle · 10 languages</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://badnitegames.co/games/duckchess/" title="Yes, the crows made a duck game. We don't talk about it."><img src="./assets/duckchess.webp" width="100%" alt="DuckThis Chess" /></a>
-      <p><b><a href="https://badnitegames.co/games/duckchess/">DuckThis Chess</a></b><br/>
-      <img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
-      <p>Real chess where every piece is a pixel-art duck and every capture becomes a short duel. The rules never change, only the show does.</p>
-      <sub>4 AI levels · two players on one phone · timed games · daily mate puzzle · offline, no account</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://badnitegames.co/games/graviti/" title="One tap. Down is up."><img src="./assets/graviti.webp" width="100%" alt="Graviti: Flip Runner" /></a>
-      <p><b><a href="https://badnitegames.co/games/graviti/">Graviti: Flip Runner</a></b><br/>
-      <img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
-      <p>A one-tap gravity runner. Your runner never stops: tap anywhere to flip gravity and dodge through 60 neon levels.</p>
-      <sub>60 levels in 3 worlds · 8 skins · 10 languages · offline, no personal data</sub>
+    <td width="50%" valign="top" align="center">
+      <a href="https://badnitegames.co/games/gleam-and-gloom/"><img src="./assets/gleam-and-gloom.webp" width="100%" alt="Gleam and Gloom" /></a>
+      <h3><a href="https://badnitegames.co/games/gleam-and-gloom/">Gleam and Gloom</a></h3>
+      <p><i>Move the light, not the hero.</i></p>
+      <p><img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
+      <p>Turn the lamps so shadows become bridges home, and stay away from Gloom, who walks them too.</p>
+      <p><sub>150 handmade levels · 30 worlds · daily puzzle · 10 languages</sub></p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top" align="center">
-      <a href="https://badnitegames.co/games/duckasso/" title="Paint it, then meet its duck twin."><img src="./assets/duckasso.webp" width="50%" alt="Duckasso: Paint Famous Art" /></a>
-      <p><b><a href="https://badnitegames.co/games/duckasso/">Duckasso: Paint Famous Art</a></b><br/>
-      <img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
-      <p>Paint the Mona Lisa, The Starry Night and more, block by block, then meet their duck twins.</p>
-      <sub>400 levels · 80 masterpieces and 40 duck parodies · daily painting · offline</sub>
+    <td width="50%" valign="top" align="center">
+      <a href="https://badnitegames.co/games/duckchess/"><img src="./assets/duckchess.webp" width="100%" alt="DuckThis Chess" /></a>
+      <h3><a href="https://badnitegames.co/games/duckchess/">DuckThis Chess</a></h3>
+      <p><i>Yes, the crows made a duck game.</i></p>
+      <p><img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
+      <p>Real chess where every piece is a pixel-art duck and every capture becomes a short duel.</p>
+      <p><sub>4 AI levels · daily mate puzzle · two players on one phone</sub></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://badnitegames.co/games/graviti/"><img src="./assets/graviti.webp" width="100%" alt="Graviti: Flip Runner" /></a>
+      <h3><a href="https://badnitegames.co/games/graviti/">Graviti: Flip Runner</a></h3>
+      <p><i>One tap. Down is up.</i></p>
+      <p><img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
+      <p>Your runner never stops: tap anywhere to flip gravity and dodge through neon levels.</p>
+      <p><sub>60 levels in 3 worlds · 8 skins · 10 languages · offline</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://badnitegames.co/games/duckasso/"><img src="./assets/duckasso.webp" width="100%" alt="Duckasso" /></a>
+      <h3><a href="https://badnitegames.co/games/duckasso/">Duckasso</a></h3>
+      <p><i>Paint it, then meet its duck twin.</i></p>
+      <p><img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
+      <p>Paint the Mona Lisa, The Starry Night and more, block by block, in a calm art puzzle.</p>
+      <p><sub>400 levels · 80 masterpieces and 40 duck parodies</sub></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://badnitegames.co/games/threeravens/"><img src="./assets/threeravens.webp" width="100%" alt="Three Ravens: Nightfall" /></a>
+      <h3><a href="https://badnitegames.co/games/threeravens/">Three Ravens: Nightfall</a></h3>
+      <p><i>The lanterns went out. Stack anyway.</i></p>
+      <p><img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
+      <p>A gothic falling-block puzzle for one hand: complete rows, break the seals, relight the valley.</p>
+      <p><sub>60 levels in 6 acts · endless night · daily omen</sub></p>
     </td>
   </tr>
 </table>
+
 
 <a name="flock"></a>
 <br/>
@@ -236,11 +268,13 @@ We are always happy to hear from good engineers and good game people: [info@badn
 
 ## 📮 Send a caw
 
-| For | Write to |
-|---|---|
-| Projects, audits, partnerships | [info@badnite.tech](mailto:info@badnite.tech) · [badnite.tech/contact](https://badnite.tech/contact/) |
-| Players, press, bug reports | [info@badnitegames.co](mailto:info@badnitegames.co) |
-| Follow the studio | [Instagram](https://www.instagram.com/badnitegames/) · [TikTok](https://www.tiktok.com/@badnitegames) |
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center"><b>Projects, audits, partnerships</b><br/><a href="mailto:info@badnite.tech">info@badnite.tech</a><br/><a href="https://badnite.tech/contact/">badnite.tech/contact</a></td>
+    <td width="33%" valign="top" align="center"><b>Players, press, bug reports</b><br/><a href="mailto:info@badnitegames.co">info@badnitegames.co</a><br/><a href="https://badnitegames.co/">badnitegames.co</a></td>
+    <td width="33%" valign="top" align="center"><b>Follow the studio</b><br/><a href="https://www.instagram.com/badnitegames/">Instagram</a><br/><a href="https://www.tiktok.com/@badnitegames">TikTok</a></td>
+  </tr>
+</table>
 
 Not sure what you need? Most Badnite Tech clients start with a **[free infrastructure audit](https://badnite.tech/contact/)**: we look at what you have and tell you where the risk is.
 
