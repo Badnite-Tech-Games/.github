@@ -252,9 +252,9 @@ We are always happy to hear from good engineers and good game people: [info@badn
 
 <table>
   <tr>
-    <td width="33%" valign="top" align="center"><b>Projects, audits, partnerships</b><br/><a href="mailto:info@badnite.tech">info@badnite.tech</a><br/><a href="https://badnite.tech/contact/">badnite.tech/contact</a><img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
-    <td width="33%" valign="top" align="center"><b>Players, press, bug reports</b><br/><a href="mailto:info@badnitegames.co">info@badnitegames.co</a><br/><a href="https://badnitegames.co/">badnitegames.co</a><img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
-    <td width="33%" valign="top" align="center"><b>Follow the studio</b><br/><a href="https://www.instagram.com/badnitegames/">Instagram</a><br/><a href="https://www.tiktok.com/@badnitegames">TikTok</a><img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
+    <td width="33%" valign="top" align="center"><b>Projects, audits, partnerships</b><br/><a href="mailto:info@badnite.tech">info@badnite.tech</a><br/><a href="https://badnite.tech/contact/">badnite.tech/contact</a><br/><a href="https://www.linkedin.com/company/badnite-tech">LinkedIn</a><img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
+    <td width="33%" valign="top" align="center"><b>Players, press, bug reports</b><br/><a href="mailto:info@badnitegames.co">info@badnitegames.co</a><br/><a href="https://badnitegames.co/">badnitegames.co</a><br/><a href="https://badnitegames.co/support/">Support</a><img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
+    <td width="33%" valign="top" align="center"><b>Follow the studio</b><br/><a href="https://www.instagram.com/badnitegames/">Instagram</a><br/><a href="https://www.tiktok.com/@badnitegames">TikTok</a><br/><a href="https://www.linkedin.com/company/badnitegames">LinkedIn</a><img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
 </table>
 
