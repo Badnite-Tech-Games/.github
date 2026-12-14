@@ -145,7 +145,7 @@
       <h3><a href="https://github.com/Badnite-Tech-Games/roomcrow">Roomcrow</a></h3>
       <p><i>Is the meeting room free?</i></p>
       <p><a href="https://github.com/Badnite-Tech-Games/roomcrow/releases/latest"><img src="https://img.shields.io/badge/download-Windows%20%C2%B7%20Linux-F4C98E?style=flat-square&labelColor=070B1A" alt="Download Roomcrow" /></a></p>
-      <p>Door displays for meeting rooms: one small server on your network, old tablets as screens, a status board and an audit log.</p>
+      <p>Door displays for meeting rooms: one small server on your network, old tablets as screens, a status board and an audit log. English and Turkish.</p>
       <p><sub>HTTPS between screens and server · no cloud, no per-screen fees</sub></p>
 <img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="50%" valign="top" align="center">
