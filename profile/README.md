@@ -139,6 +139,18 @@
       <p><sub>Automatic updates on Windows · your files stay with you</sub></p>
 <img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/Badnite-Tech-Games/roomcrow"><img src="./assets/roomcrow.webp" width="100%" alt="Roomcrow" /></a>
+      <h3><a href="https://github.com/Badnite-Tech-Games/roomcrow">Roomcrow</a></h3>
+      <p><i>Is the meeting room free?</i></p>
+      <p><a href="https://github.com/Badnite-Tech-Games/roomcrow/releases/latest"><img src="https://img.shields.io/badge/download-Windows%20%C2%B7%20Linux-F4C98E?style=flat-square&labelColor=070B1A" alt="Download Roomcrow" /></a></p>
+      <p>Door displays for meeting rooms: one small server on your network, old tablets as screens, a status board and an audit log.</p>
+      <p><sub>HTTPS between screens and server · no cloud, no per-screen fees</sub></p>
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
+    <td width="50%" valign="top" align="center">
+<img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
+  </tr>
 </table>
 
 <p align="center">No account, no ads, no telemetry. Your data stays on your computer. More at <a href="https://badnite.tech/software/">badnite.tech/software</a>.</p>
@@ -156,7 +168,7 @@
       <p><i>One quick game. Go on.</i></p>
       <p><a href="https://play.google.com/store/apps/details?id=co.badnitegames.ludamira"><img src="https://img.shields.io/badge/Google%20Play-out%20now-F4C98E?style=flat-square&labelColor=070B1A" alt="Out now on Google Play" /></a></p>
       <p>35 board, card, tile and dice games in portrait, from chess to Okey and hanafuda, by their official rules.</p>
-      <p><sub>4 AI levels · daily challenge · 15 languages · offline</sub></p>
+      <p><sub>4 difficulty levels · daily challenge · 15 languages · offline</sub></p>
 <img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="50%" valign="top" align="center">
       <a href="https://badnitegames.co/games/gleam-and-gloom/"><img src="./assets/gleam-and-gloom.webp" width="100%" alt="Gleam and Gloom" /></a>
@@ -174,7 +186,7 @@
       <p><i>Yes, the crows made a duck game.</i></p>
       <p><img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
       <p>Real chess where every piece is a pixel-art duck and every capture becomes a short duel.</p>
-      <p><sub>4 AI levels · daily mate puzzle · two players on one phone</sub></p>
+      <p><sub>4 difficulty levels · daily mate puzzle · two players on one phone</sub></p>
 <img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="50%" valign="top" align="center">
       <a href="https://badnitegames.co/games/graviti/"><img src="./assets/graviti.webp" width="100%" alt="Graviti: Flip Runner" /></a>
