@@ -149,17 +149,19 @@
       <p><sub>HTTPS between screens and server · no cloud, no per-screen fees</sub></p>
 <img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
     <td width="50%" valign="top" align="center">
-      <a href="https://badnite.tech/software/#nitetv"><img src="./assets/nitetv.webp" width="100%" alt="NiteTV" /></a>
-      <h3><a href="https://badnite.tech/software/#nitetv">NiteTV</a></h3>
-      <p><i>Your playlist, on the big screen.</i></p>
-      <p><img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
-      <p>An IPTV player for Android phones and tablets: M3U and Xtream Codes, a 7-day TV guide, movies and series, casting to your TV.</p>
-      <p><sub>MIT license · player only, no channels included · English and Turkish</sub></p>
 <img src="./assets/spacer.svg" width="900" height="1" alt="" /></td>
   </tr>
 </table>
 
 <p align="center">No account, no ads, no telemetry. Your data stays on your computer. More at <a href="https://badnite.tech/software/">badnite.tech/software</a>.</p>
+
+<h3 align="center">NiteTV</h3>
+
+<a href="https://badnite.tech/software/#nitetv"><img src="./assets/nitetv.webp" width="100%" alt="NiteTV home screen on a tablet" /></a>
+
+<p align="center"><i>Your playlist, on the big screen.</i><br/><img src="https://img.shields.io/badge/Android-coming%20soon-8A506E?style=flat-square&labelColor=070B1A" alt="Coming soon" /></p>
+
+<p align="center"><b><a href="https://badnite.tech/software/#nitetv">NiteTV</a></b> is our IPTV player for Android phones and tablets: M3U and Xtream Codes, a 7-day TV guide, movies and series, casting to your TV.<br/><sub>Player only, no channels included · English and Turkish</sub></p>
 
 <a name="games"></a>
 <br/>
