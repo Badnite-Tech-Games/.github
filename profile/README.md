@@ -163,6 +163,14 @@
 
 <p align="center"><b><a href="https://badnite.tech/software/#nitetv">NiteTV</a></b> is our IPTV player for Android phones and tablets: M3U and Xtream Codes, a 7-day TV guide, movies and series, casting to your TV.<br/><sub>Player only, no channels included · English and Turkish</sub></p>
 
+<h3 align="center">Wakeful</h3>
+
+<a href="https://badnite.tech/software/#wakeful"><img src="./assets/wakeful.webp" width="100%" alt="Wakeful home, on-air and soothing sounds screens" /></a>
+
+<p align="center"><i>Your old phone, on night watch.</i><br/><img src="https://img.shields.io/badge/Android-closed%20testing-8A506E?style=flat-square&labelColor=070B1A" alt="Closed testing on Google Play" /></p>
+
+<p align="center"><b><a href="https://badnite.tech/software/#wakeful">Wakeful</a></b> turns an old Android phone into a camera for your baby, an elderly relative, a pet or your home: live picture and sound on another phone or in a browser, QR pairing, soothing sounds and battery care.<br/><sub>Your own Wi-Fi only · no account, no cloud, no ads · English and Turkish</sub></p>
+
 <a name="games"></a>
 <br/>
 
